@@ -52,9 +52,3 @@ for producto in menu:
         print("Promocion aplicada: No")
         
     print("----------------------------------------")
-
-
-print("\n============================================")
-print("RESUMEN DE LA PROMOCION")
-print("Productos con descuento:", productos_con_descuento)
-print("============================================")
